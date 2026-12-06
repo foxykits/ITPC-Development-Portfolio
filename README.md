@@ -1,4 +1,4 @@
-# ITPC ? AI-Assisted Personal Software Development
+## ITPC - AI-Assisted Personal Software Development
 
 I am an independent developer in Japan building Windows tools to solve everyday problems using AI-assisted development. My long-term goal is to build useful software and improve the engineering environment in which AI and humans develop, test and deliver applications together.
 
